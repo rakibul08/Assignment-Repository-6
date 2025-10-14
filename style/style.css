@@ -11,8 +11,8 @@
 .main-card{
     
     width: auto;
-     gap: 20px;
-    /* background-color: blue; */
+     gap:   62px;
+  
     display:flex;
     grid-template-columns: repeat(1,1fr);
     justify-content: center;
@@ -21,8 +21,8 @@
  .loading-section{
    
     width: 200px;
-    text-align: left;
-    justify-items: center;
+    
+    justify-items: left;
      height: 670px;
   
    
@@ -41,27 +41,39 @@
     
 }
 .card-contain{
-   width: 314px;
+   width: 351px;
     height:324px;
+    border-radius: 20px;
     background-color: white;
     padding:  0 20px 0 20px;
     
 }
-
+ 
 .card-image{
- width:274px;
- padding: 10px 0 0 0 ;
+ width:344px;
+ padding: 14px 0 0 0 ;
     height: 167px;
   
-    /* padding-left: 20px; */
-     /* padding:  0 20px 0 20px; */
+    
 }
-/* .taka{
+
    
-    padding:  0 0 0 110px;
     
     
-} */
+    
+  .sohan:hover {
+      background-color:rgb(122, 203, 0);
+      color: white;
+    border-radius: 4px;
+    padding:10px;
+      transition: background-color 0.3s;
+    }
+
+   .sohan{
+    width: 190px;
+     text-align: left;
+     height: 40px;
+   }
 .fruit{
     
    
@@ -76,7 +88,7 @@
 }
 .button{
    border: 2px solid ;
-  width: 264px;
+  width:  311px;
     height: 36px;
     color: white;
     border-radius:40px ;
@@ -160,7 +172,7 @@ gap: 20px;
 }
 .input-box{
     
-   width: 409px;
+   width: 550px;
     height:303px;
     background-color:green;
     justify-content: center;
@@ -170,12 +182,15 @@ gap: 20px;
    
 }
 input{
-    width: 336px;
+    width: 486px;
     justify-content: center;
     gap: 40px;
     height: 33px;
     border-radius: 10px 10px 10px 10px;
     background-color: white;
+}
+.input{
+    background-color: yellow;
 }
 .fotter{
     width: auto;
