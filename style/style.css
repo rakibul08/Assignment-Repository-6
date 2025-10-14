@@ -1,0 +1,186 @@
+/* main  */
+.card-container{
+    height:auto;
+    width: auto;
+    
+  padding: 40px;
+ 
+  background-color:(#71ad83);
+    /* padding-top: 20px; */
+}
+.main-card{
+    
+    width: auto;
+     gap: 20px;
+    /* background-color: blue; */
+    display:flex;
+    grid-template-columns: repeat(1,1fr);
+    justify-content: center;
+}
+/* loading secttion  */
+ .loading-section{
+   
+    width: 200px;
+    text-align: left;
+    justify-items: center;
+     height: 670px;
+  
+   
+ }
+ 
+
+.card-section{
+  
+    width:1039px; 
+   
+    gap: 10px;
+   
+    display: grid;
+    grid-template-columns: repeat(3,2fr);
+   
+    
+}
+.card-contain{
+   width: 314px;
+    height:324px;
+    background-color: white;
+    padding:  0 20px 0 20px;
+    
+}
+
+.card-image{
+ width:274px;
+ padding: 10px 0 0 0 ;
+    height: 167px;
+  
+    /* padding-left: 20px; */
+     /* padding:  0 20px 0 20px; */
+}
+/* .taka{
+   
+    padding:  0 0 0 110px;
+    
+    
+} */
+.fruit{
+    
+   
+   width:100%;
+   color: green;
+    background-color: rgb(176, 243, 220); 
+    height: 27px;
+    padding: 0 12px ;
+    border-radius: 20px;
+    
+    
+}
+.button{
+   border: 2px solid ;
+  width: 264px;
+    height: 36px;
+    color: white;
+    border-radius:40px ;
+    background-color: #15803D;
+    
+    
+}
+/* history section */
+.history-section{
+    
+    width:  250px;
+   
+    background-color:white;
+} 
+
+
+   
+
+/* ; */
+.choice-tree{
+    font-weight: bold;
+    font-size: 20px;
+    text-align: center;
+    padding: 20px;
+    
+} 
+/* about section */
+.abuot-section{
+   
+align-items: center;
+justify-items: center;
+
+} 
+img{
+      width: 529px;
+    height: 416px;
+}
+
+.about-contant{
+    display: flex;
+     justify-content: center;
+width: 600px;
+align-items: center;
+gap: 20px;
+}
+.about-text{
+   font-size: 12px;
+}
+/* our section   */
+.our-section{
+    
+    height: 300px;
+    width: auto;
+    background-color: #CFF0DC;
+ text-align: center;
+    align-items: center;
+    padding: 40px 0 0 0;
+}
+.our-card{
+    display: flex;
+      justify-content: center;
+    gap: 50px;
+    align-content: center;
+}
+.section-card{
+   border-radius:10px 10px 10px 10px ;
+    width: 443px;
+    height: 144px;
+    background-color: white;
+   align-content: center;
+    text-align: center;
+}
+/* input section  */
+.input-sction{
+    width: auto;
+    height: 500px;
+    background-color: #166534;
+    justify-items: center;
+    align-items: center;
+    padding:44px 0 0 0;
+}
+.input-box{
+    
+   width: 409px;
+    height:303px;
+    background-color:green;
+    justify-content: center;
+    box-shadow: 2px green;
+    padding:47px 33px 20px 33px;
+    border-radius: 10px 10px 10px 10px;
+   
+}
+input{
+    width: 336px;
+    justify-content: center;
+    gap: 40px;
+    height: 33px;
+    border-radius: 10px 10px 10px 10px;
+    background-color: white;
+}
+.fotter{
+    width: auto;
+    height: 44px;
+    background-color: #14532D;
+    text-align: center;
+    align-content: center;
+}

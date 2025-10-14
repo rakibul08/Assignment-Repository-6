@@ -4,8 +4,141 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tree Arth</title>
+  <!-- Dasi ui -->
+           <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+<link rel="stylesheet" href="style/style.css">
+<!-- tailwindcss -->
+ <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 <body>
-    
+   <!-- nav -->
+    <div class="navbar  justify-around bg-green-800 shadow-sm">
+  <div class="">
+    <div class="dropdown">
+      <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+      </div>
+      <ul
+        tabindex="0"
+        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+        <li><a>About</a></li>
+     <li><a>Gallrey</a></li>
+      <li><a >Plant a Tree</a></li>
+     
+          </ul>
+
+      </ul>
+    </div>
+    <h4 class=" pb-5 btn-ghost text-xl text-white hidden md:block">Green Eath</h4>
+  </div>
+  <div class="navbar-center hidden text-white md:flex">
+    <ul class="menu menu-horizontal px-1">
+      <li><a>About</a></li>
+     <li><a>Gallrey</a></li>
+      <li><a >Plant a Tree</a></li>
+     
+    </ul>
+  </div>
+  <div class=" ">
+    <a class="btn    bg-yellow-500  text-green-600">Plant a Tree</a>
+  </div>
+</div>
+<!-- Banner section  -->
+ <div class="flex h-auto  items-center mx-auto justify-around bg-green-100">
+    <img class="hidden md:block" src="assets/hero-leaf1.png" alt="">
+    <div class=" text-center text-2xl pt-4">
+        <h3 class="font-bold text-3xl mt-5 md:text-5xl">Plant a Tree, Grow a Future</h3>
+    <p class="my-6  text-base md:text-lg text-center  p-5 ">Join our mission to plant 1 million trees and make the Earth greener for future
+generations.</p>
+<div class="  my-6">
+    <a class=" btn    bg-yellow-500  text-green-600 ">Get Involved</a>
+  </div>
+</div>
+
+    <img class="hidden md:block" src="assets/hero-leaf2.png" alt="">
+ </div>
+ <main class="card-container bg-green-50" id="loading-section">
+<!-- left side -->
+ <h3 class="choice-tree">Choose Your Trees</h3>
+  
+<section class="main-card">
+  <section class="loading-section" >
+
+
+<div id="load-container">
+  
+
+</div>
+
+  </section>
+  <!-- medule -->
+  <section id="card-container" class="card-section ">
+
+</section>
+  <!-- right -->
+<div class="history-section">
+
+</div>
+
+</section>
+ <section class="abuot-section ">
+  <h4 class="pb-10 font-bold text-2xl">About the Campaign</h4>
+  <div class="about-contant">
+    <img src="assets/about.png" alt="">
+    <div class="about-text ">
+      <p>Green Earth is a global tree plantation initiative dedicated to fighting climate change. Since our start, we’ve planted over 500,000 trees worldwide. By joining our campaign, you help restore forests, create habitats for wildlife, and combat global warming.</p>
+
+      <ul class="pt-4">
+        <ol>Restoration of natural habitats</ol>
+        <li>Improvement of air quality</li>
+        <li>Support for local communities</li>
+   
+      </ul>
+    </div>
+  </div>
+ </section>
+ </main>
+<section class="our-section">
+  <h1 class="pb-8 font-bold  text-2xl">Our Impact</h1>
+  <div class="our-card">
+    <!-- card-1 -->
+    <div class="section-card">
+      <h3 class="text-4xl text-green-500">500K+</h3>
+      <p class="text-1xl pt-3">Trees Planted</p>
+    </div>
+    <!-- card2  -->
+     <div class="section-card">
+      <h3 class="text-4xl text-green-500">500K+</h3>
+      <p class="text-1xl pt-3">Trees Planted</p>
+    </div> 
+    <!-- card 3  -->
+    <div class="section-card">
+      <h3 class="text-4xl text-green-500">500K+</h3>
+      <p class="text-1xl pt-3">Trees Planted</p>
+    </div>
+  </div>
+</section>
+
+<section class="input-sction">
+  <h1 class="pb-8 font-bold">Plant a Tree Today</h1>
+  <div class="input-box">
+    <div class="box"><input ></div>
+    <br>
+    <div class="box"><input ></div>
+    <br>
+    <div class="box"><input ></div>
+    <br>
+   <div> <input type="button" value="Donate Now"></div>
+  </div>
+</section>
+<footer>
+  <div class="fotter">
+
+<h1>© 2025 Green Earth. All Rights Reserved.</h1>
+  </div>
+</footer>
+<script src="script/index.js"></script>
 </body>
 </html>
