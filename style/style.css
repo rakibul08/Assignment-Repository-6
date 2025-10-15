@@ -64,8 +64,8 @@
   .sohan:hover {
       background-color:rgb(122, 203, 0);
       color: white;
-    border-radius: 4px;
-    padding:10px;
+    border-radius: 4px; 
+    padding:0 5px 5px 5px;
       transition: background-color 0.3s;
     }
 
@@ -174,7 +174,7 @@ gap: 20px;
     
    width: 550px;
     height:303px;
-    background-color:green;
+    background-color:rgb(24, 151, 24);
     justify-content: center;
     box-shadow: 2px green;
     padding:47px 33px 20px 33px;
@@ -199,3 +199,68 @@ input{
     text-align: center;
     align-content: center;
 }
+
+/* responsive  degin  */
+
+  @media (max-width: 768px){
+    .main-card{
+        flex-direction: column;
+     
+     
+    }
+    .card-section{
+    gap: 10px;
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    }
+    .history-section{
+        height: 250px;
+        width:361px;
+        padding-bottom: 30px;
+    }
+.about-contant{
+flex-direction: column;
+width: 200px;
+justify-items: center;
+
+}
+.abuot-section {
+padding: 20px;
+}
+.sohan{
+    font-size: 40px;
+    width: 350px;
+    padding-top:20px ;
+    height: 64px;
+}
+img{
+    width: 329px;
+    height: 216px;
+
+}
+.card-section{
+   
+    width: 425px;
+    
+}
+.section-card{
+    width:  141px;
+}
+
+
+.our-card{
+    height: auto;
+    gap: 10px;
+}
+
+.card-container{
+  width: 484;
+}
+input{
+    width: 300px;
+}
+.input-box {
+    width: 484px;
+   
+}
+  }

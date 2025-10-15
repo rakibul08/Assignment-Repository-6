@@ -11,7 +11,7 @@ const displayTree = (trees) => {
     
     for ( let tree of trees) {
         const btnDiv = document.createElement("div");
-        btnDiv.innerHTML = `<button class="sohan" onclick="levelCard(${tree.id})" class="">${tree.category_name}</button>
+        btnDiv.innerHTML = `<button  class="sohan" onclick="levelCard(${tree.id})" class="">${tree.category_name}</button>
         `
         ;
         loadContainer.appendChild(btnDiv);
