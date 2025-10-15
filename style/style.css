@@ -123,7 +123,7 @@ justify-items: center;
 
 } 
 img{
-      width: 529px;
+      width: 375px;
     height: 416px;
 }
 
@@ -186,11 +186,16 @@ input{
     justify-content: center;
     gap: 40px;
     height: 33px;
+    padding: 20px;
     border-radius: 10px 10px 10px 10px;
     background-color: white;
 }
-.input{
+.donate{
     background-color: yellow;
+    width: 481px;
+   border-radius: 5px;
+    text-align: center;
+    height:30px;
 }
 .fotter{
     width: auto;
@@ -202,9 +207,10 @@ input{
 
 /* responsive  degin  */
 
-  @media (max-width: 768px){
+   @media (max-width: 768px) {
     .main-card{
         flex-direction: column;
+        justify-items: center;
      
      
     }
@@ -212,6 +218,9 @@ input{
     gap: 10px;
     display: grid;
     grid-template-columns: repeat(1,1fr);
+    }
+    .card-contain{
+        width:400px ;
     }
     .history-section{
         height: 250px;
@@ -233,9 +242,10 @@ padding: 20px;
     padding-top:20px ;
     height: 64px;
 }
-img{
-    width: 329px;
-    height: 216px;
+
+.card-image{
+    width: 363px;
+    height: 116px;
 
 }
 .card-section{
@@ -257,10 +267,18 @@ img{
   width: 484;
 }
 input{
-    width: 300px;
+    width: 420px;
 }
 .input-box {
     width: 484px;
    
 }
-  }
+.button{
+   width:361px;
+}
+.donate{
+    
+width: 420px;
+}
+img{height: 155px;}
+  } 
