@@ -1,7 +1,47 @@
+.banner{
+   
+    height: 420px;
+    background-color: #CFF0DC;
+    display: flex;
+    justify-content: space-between;
+}
+
+ .baner-image{
+  
+    width:491px;
+ }
+
+.banner-center{
+    text-align: center;
+     padding: 123px 0 0 0 ;
+}
+
+.banner-medule{
+   
+    width: 779px;
+    height: 416px;
+}
+.font {
+    font-size: 55px;
+    font-weight: bold;
+}
+.banner-title{
+    font-weight:100;
+}
+.get-button{
+    border: 2px solid yellow;
+   
+    padding:10px 27px 9px 25px;
+    border-radius: 15px;
+    background-color: yellow;
+    color: green;
+}
+
 /* main  */
 .card-container{
     height:auto;
     width: auto;
+    
     
   padding: 40px;
  
@@ -12,34 +52,29 @@
     
     width: auto;
      gap:   62px;
-  
-    display:flex;
+  display:flex;
+    
     grid-template-columns: repeat(1,1fr);
     justify-content: center;
 }
 /* loading secttion  */
  .loading-section{
-   
-    width: 200px;
-    
+    height: 670px;
+   width: 200px;
     justify-items: left;
-     height: 670px;
-  
+    
    
  }
  
+ 
 
 .card-section{
-  
-    width:1039px; 
-   
+  width:1039px; 
     gap: 10px;
-   
-    display: grid;
+   display: grid;
     grid-template-columns: repeat(3,2fr);
-   
-    
-}
+  }    
+
 .card-contain{
    width: 351px;
     height:324px;
@@ -66,7 +101,7 @@
       color: white;
     border-radius: 4px; 
     padding:0 5px 5px 5px;
-      transition: background-color 0.3s;
+     
     }
 
    .sohan{
@@ -100,11 +135,25 @@
 .history-section{
     
     width:  250px;
-   
+   font-size: 20px;
+   font-weight: bold;
+   padding: 20px;
+   padding-bottom: 10px;
+
     background-color:white;
 } 
+.Your{
+    font-size: 20px;
+    font-weight: bold;
+    padding-bottom: 6px;
+}
 
-
+.under-line{
+   border-top: 1px solid black;
+   display: flex;
+ padding-bottom: 10px;
+   justify-content: space-between;
+ }
    
 
 /* ; */
@@ -122,7 +171,7 @@ align-items: center;
 justify-items: center;
 
 } 
-img{
+.about-img{
       width: 375px;
     height: 416px;
 }
@@ -204,6 +253,29 @@ input{
     text-align: center;
     align-content: center;
 }
+.active{
+    background-color:green;
+      color: white;
+    border-radius: 4px;
+}
+
+.modal-box{
+     height:500px; 
+    
+}
+.drop-image{
+    height:200px;
+    width: 500px;
+    border-radius: 10px;
+    padding: 10px 0 10px ;
+}
+.drop-title{
+    padding: 5px 0  5px 0;
+   
+}
+.black{
+     font-weight: bold;
+}
 
 /* responsive  degin  */
 
@@ -280,5 +352,26 @@ input{
     
 width: 420px;
 }
-img{height: 155px;}
+
+.banner-right{
+   display: block;
+}
+.baner-image{
+    visibility: hidden;
+}
+.banner-medule{
+
+
+}
+.banner-center
+{
+ width: 200px;  
+}
+.banner{
+   width: 539px;
+}
+.font{
+    width: 400px;
+}
+
   } 

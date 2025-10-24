@@ -37,28 +37,37 @@
     <ul class="menu menu-horizontal px-1">
       <li><a>About</a></li>
      <li><a>Gallrey</a></li>
-      <li><a >Plant a Tree</a></li>
+      <li><a >Plant a Tree </a></li>
      
     </ul>
   </div>
   <div class=" ">
-    <a class="btn    bg-yellow-500  text-green-600">Plant a Tree</a>
+    <a class="btn    bg-yellow-500  text-green-600">Plant a </a>
   </div>
 </div>
 <!-- Banner section  -->
- <div class="flex h-auto  items-center mx-auto justify-around bg-green-100">
-    <img class="hidden md:block" src="assets/hero-leaf1.png" alt="">
-    <div class=" text-center text-2xl pt-4">
-        <h3 class="font-bold text-3xl mt-5  md:text-5xl">Plant a Tree, Grow a Future</h3>
-    <p class="my-6  text-base md:text-lg text-center  p-5 ">Join our mission to plant 1 million trees and make the Earth greener for future
+<section class="banner">
+
+  <img class="baner-image" src=" assets/hero-leaf1.png" alt="">
+
+  
+  <div class="banner-medule">
+  <div class="banner-center ">
+        <h3 class="font ">Plant a Tree, Grow a Future</h3>
+       
+    <p class=" banner-title">Join our mission to plant 1 million trees and make the Earth greener for future
 generations.</p>
-<div class="  my-6">
-    <a class=" btn    bg-yellow-500  text-green-600 ">Get Involved</a>
+<br>
+<div >
+    <a class=" get-button">Get Involved</a>
   </div>
 </div>
+  </div>
+ 
+<img class="baner-image" src="assets/hero-leaf2.png" alt="">
+ 
 
-    <img class="hidden md:block" src="assets/hero-leaf2.png" alt="">
- </div>
+</section>
   <main class="card-container bg-green-50" id="loading-section">
 <!-- left side -->
  <h3 class="choice-tree">Choose Your Trees</h3>
@@ -80,14 +89,19 @@ generations.</p>
 </section>
   <!-- right -->
 <div class="history-section">
+<h1 class="Your">Your Cart</h1>
 
+<div class="under-line">
+  <h1>Total:</h1>
+  <h2>0৳</h2>
+</div>
 </div>
 
 </section>
  <section class="abuot-section ">
   <h4 class="pb-10 font-bold text-2xl">About the Campaign</h4>
   <div class="about-contant">
-    <img src="assets/about.png" alt="">
+    <img class=" about-img" src="assets/about.png" alt="">
     <div class="about-text ">
       <p>Green Earth is a global tree plantation initiative dedicated to fighting climate change. Since our start, we’ve planted over 500,000 trees worldwide. By joining our campaign, you help restore forests, create habitats for wildlife, and combat global warming.</p>
 
@@ -125,7 +139,7 @@ generations.</p>
 <section class="input-sction">
   <h1 class="pb-8 font-bold  text-white text-2xl">Plant a Tree Today</h1>
   <div class="input-box">
-    <div class="box"><input placeholder="Enter Your Email" ></div>
+    <div class="box" ><input type="email " placeholder="Enter Your Email" ></div>
     <br>
     <div class="box"><input placeholder="Enter Your Name"></div>
     <br>
@@ -140,6 +154,13 @@ generations.</p>
 <h1>© 2025 Green Earth. All Rights Reserved.</h1>
   </div>
 </footer>
+ 
+<!-- <button class="btn " onclick="my_modal_5.showModal()">open modal</button> -->
+<dialog id="my_modal_5" class="modal modal-bottom sm:modal-middle">
+  <div class="modal-box" id="modal-container">
+   
+  </div>
+</dialog>
  <script src="script/index.js"></script>  
 </body>
 </html>
