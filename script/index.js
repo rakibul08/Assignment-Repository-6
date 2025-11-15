@@ -5,7 +5,7 @@ const loadTrees= () => {
 ));
 };
 
-const displayTree = (trees) => {
+const displayTree = (trees) =>{
     const loadContainer = document.getElementById("load-container");
     loadContainer.innerHTML = "";
     
@@ -42,7 +42,7 @@ for(let card of cards){
     <div class="card-contain ">
   <img class="card-image " src="${card.image}" alt="">
   <div class="pt-2">
-    <h1 class="font-bold" onclick="loadDetails(${card.id})">${card.name}</h1>
+    <h1 class="font-bold font-title" onclick="loadDetails(${card.id})">${card.name}</h1>
   <p class="text-[8px]">${card.description}</p>
   
   </div>
@@ -51,7 +51,7 @@ for(let card of cards){
     <h2 class="taka">${card.price}</h2>
   </div>
  <div class="pt-2">
-   <button class="button" onclick="showAlert()">Add to Cart</button>
+   <button class="button " onclick="addCart(this)">Add to Cart</button>
  </div>
 </div> 
     `;
@@ -60,8 +60,9 @@ for(let card of cards){
 } 
 function showAlert() {
       alert("${card.category}");
+}
         
-    }
+//     }
 CardLoad();
 
 const levelCard=(id)=>{
@@ -102,7 +103,7 @@ const displayDetails=(card)=>{
     <p class="drop-title"><span class="black">Price:</span> ${card.price}</p>
     
     <p class="drop-title"><span class="black">Description:</span>
-    ${card.description }</p>
+    ${card.description}</p>
  
     
     <div class="modal-action">
@@ -115,11 +116,17 @@ const displayDetails=(card)=>{
   document.getElementById("my_modal_5").showModal();
 }
 
-// {
-//     "id": 10,
-//     "image": "https://i.ibb.co.com/50K7Cgv/amla-min.jpg",
-//     "name": "Amla Tree",
-//     "description": "A small to medium tree producing fruits rich in Vitamin C and antioxidants. Its fruits are used in Ayurvedic tonics for boosting immunity.",
-//     "category": "Medicinal Tree",
-//     "price": 550
-// }
+// Add card 
+// document.getElementById("card-container").addEventListener('click',(e)=>{
+// console.log(e.target);
+// })
+const addCart = (btn) => {
+const card=btn.parentNode.parentNode;
+const treeTitle=card.querySelector(".font-title").innerText;
+ const treePrice=card.querySelector(".taka").innerText;
+ const foodPriceNum=Number(treePrice);
+console.log(treeTitle,foodPriceNum);
+  
+};
+// const  
+// 16 minite    

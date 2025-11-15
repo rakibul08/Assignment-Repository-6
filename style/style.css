@@ -22,7 +22,7 @@
     height: 416px;
 }
 .font {
-    font-size: 55px;
+    font-size: 57px;
     font-weight: bold;
 }
 .banner-title{
@@ -59,8 +59,10 @@
 }
 /* loading secttion  */
  .loading-section{
-    height: 670px;
-   width: 200px;
+    /* height: 670px; */
+    display: flex;
+    flex-direction: column;
+   /* width: 200px; */
     justify-items: left;
     
    
@@ -276,18 +278,36 @@ input{
 .black{
      font-weight: bold;
 }
+.history{
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+    align-content: center;
+    justify-items: center;
+   padding: 10px;
+    background-color: #CFF0DC;
+    border-radius: 5px;
+}
+.history-title{
+    color: white;
+}
+.history-main{
+    padding: 10px 0 10px 0;
+}
 
 /* responsive  degin  */
 
    @media (max-width: 768px) {
     .main-card{
         flex-direction: column;
-        justify-items: center;
+        align-items: center;
+        justify-content: center;
+        
      
      
     }
     .card-section{
-    gap: 10px;
+    gap: 53px;
     display: grid;
     grid-template-columns: repeat(1,1fr);
     }
@@ -308,6 +328,9 @@ justify-items: center;
 .abuot-section {
 padding: 20px;
 }
+.about-img {
+    height: 250px;
+}
 .sohan{
     font-size: 40px;
     width: 350px;
@@ -323,6 +346,7 @@ padding: 20px;
 .card-section{
    
     width: 425px;
+    padding-bottom: 40px;
     
 }
 .section-card{
@@ -339,39 +363,43 @@ padding: 20px;
   width: 484;
 }
 input{
-    width: 420px;
+    width: 351px;
 }
-.input-box {
-    width: 484px;
+/* .input-box {
+    width: 484px; */
    
-}
+
 .button{
    width:361px;
 }
 .donate{
     
-width: 420px;
+width:351px;
 }
 
-.banner-right{
-   display: block;
-}
+
 .baner-image{
-    visibility: hidden;
+   display: none;
 }
 .banner-medule{
-
-
+ width:auto;
+justify-items: center;
 }
-.banner-center
+.banner-title 
 {
- width: 200px;  
+ font-size: 20px;
+ 
 }
 .banner{
-   width: 539px;
-}
-.font{
-    width: 400px;
+   width:auto;
+  
 }
 
-  } 
+.input-box{
+  width: 420px;;
+}
+
+.active{
+    padding: 2px;
+}
+}
