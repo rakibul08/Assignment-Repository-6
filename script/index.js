@@ -4,7 +4,9 @@ const loadTrees= () => {
     .then((json)=>displayTree(json.categories
 ));
 };
-
+ 
+ let cards=[]
+ let total=0;
 const displayTree = (trees) =>{
     const loadContainer = document.getElementById("load-container");
     loadContainer.innerHTML = "";
@@ -42,7 +44,7 @@ for(let card of cards){
     <div class="card-contain ">
   <img class="card-image " src="${card.image}" alt="">
   <div class="pt-2">
-    <h1 class="font-bold font-title" onclick="loadDetails(${card.id})">${card.name}</h1>
+    <h1 id="" class="font-bold font-title"  onclick="loadDetails(${card.id})">${card.name}</h1>
   <p class="text-[8px]">${card.description}</p>
   
   </div>
@@ -120,13 +122,62 @@ const displayDetails=(card)=>{
 // document.getElementById("card-container").addEventListener('click',(e)=>{
 // console.log(e.target);
 // })
-const addCart = (btn) => {
+const addCart = (btn) => { 
+ 
 const card=btn.parentNode.parentNode;
 const treeTitle=card.querySelector(".font-title").innerText;
  const treePrice=card.querySelector(".taka").innerText;
  const foodPriceNum=Number(treePrice);
-console.log(treeTitle,foodPriceNum);
-  
+// console.log(treeTitle,foodPriceNum);
+if(cards.find(item=>item.treeTittle==treeTitle)){
+  return
+} 
+const selectItem={
+  treeTittle:treeTitle,
+  foodPriceNum:foodPriceNum,
+
+} ;
+cards.push(selectItem);
+total = Number(total) + Number(foodPriceNum)
+displayHistory(cards);
+displayTotal(total)
 };
-// const  
+const displayTotal=(val)=>{
+  document.getElementById("cart-Total").innerHTML=val;
+};
+const displayHistory=(cards)=>{
+  const historyContainer=document.getElementById("history-main")
+historyContainer.innerHTML="";
+for(let item of cards){
+  
+  const newItem=document.createElement("div");
+  newItem.innerHTML=`
+  
+   <div class="history" onclick="removeCart(this)">
+  <div>
+    <h4 class="green font-title">${ item. treeTittle}</h4>
+    <h4 > <span class="green-price">${ item.foodPriceNum}</span>x1</h4>
+  </div>
+  <div>
+   <button class=""><i class="fa-solid fa-xmark"></i></button>
+    
+</div>
+</div>
+  `;
+  historyContainer.append(newItem);
+}
+}; 
+const removeCart=(btn)=>{
+  
+ const item=btn.parentNode;
+ const treeTitle=item.querySelector(".font-title").innerText;
+ const foodPriceNum=Number(item.querySelector(".green-price").innerText);
+ console.log(item.querySelector(".green"))
+ cards=cards.filter(item=>item.treeTittle !=treeTitle);
+ total = (total)-(foodPriceNum)
+ 
+ displayHistory( cards);
+displayTotal(total);
+};
+
 // 16 minite    
